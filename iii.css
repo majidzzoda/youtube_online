@@ -1,0 +1,18 @@
+.kalon {
+    display: flex;
+    justify-content: space-between;
+}
+
+.first {
+    width: 700px;
+    border-radius: 10px;
+}
+
+.second {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.videoCart {
+    display: flex;
+}
